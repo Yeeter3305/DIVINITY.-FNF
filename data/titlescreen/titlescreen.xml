@@ -21,7 +21,7 @@
 			<line text="ENDLESS CARNAGE" />
 		</text>
 
-		<text beat="5">
+		<text beat="6">
 			<line text="AND REMEMBER" />
 		</text>
 
@@ -37,15 +37,31 @@
 			<line text="STAND" />
 		</text>
 
-		<text beat="12">
+		<text beat="11">
 			<line text="STAND" />
 			<line text="YOUR" />
 		</text>
 
-		<text beat="14">
+		<text beat="12">
 			<line text="STAND" />
 			<line text="YOUR" />
 			<line text="GROUND" />
+		</text>
+
+		<text beat="13">
+			<line text="DI" />
+		</text>
+
+		<text beat="14">
+			<line text="DIVI" />
+		</text>
+
+		<text beat="15">
+			<line text="DIVINI" />
+		</text>
+
+		<text beat="16">
+			<line text="DIVINITY." />
 		</text>
 	</intro>
 </titlestate>
